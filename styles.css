@@ -1,0 +1,172 @@
+:root {
+    --primary-color: #4a90e2;
+    --secondary-color: #0d1b2a;
+    --background-color: #1b263b;
+    --text-color: #e0e1dd;
+    --font-main: 'Poppins', sans-serif;
+} 
+html {
+    scroll-behavior: smooth;
+} 
+.about p {
+    line-height: 1.7;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+body { 
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-main);
+    background-color: var(--background-color);
+    color: var(--text-color); 
+} 
+h2 {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 2.5rem;
+    font-weight: 600;
+} 
+section {
+    padding: 3rem 1.5rem;
+    max-width: 900px;
+    margin: 0 auto;
+} 
+.nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    position: sticky;
+    top: 0;
+} 
+.nav-links{
+    display: none;
+    flex-direction: column;
+    gap: 1rem;
+} 
+.nav-links.open{
+    display: flex;
+} 
+.menu-btn{
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+} 
+.hero{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+}
+.hero {
+    padding: 4rem 1rem;
+    background: linear-gradient(135deg, #4a90e2, #1c1c1c);
+    color: white;
+    border-radius: 0 0 20px 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-top: 1rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+ 
+.hero-image{ 
+
+    width:150px;
+    max-width: 100%;
+    border-radius: 50%;
+    height:auto;
+    filter: brightness (1.1) contrast(1.2);
+}  
+.btn {
+    display : inline-block;
+    padding: 0.7rem 1.2rem;
+    background: var(--primary-color);
+    color:white;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 1rem; 
+}
+    /* grids */
+    .projects-grid{
+        display: grid;
+        gap:1rem;} 
+
+    .project-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+
+.project-card {
+    background: #1e1e1e;
+    color: #e6e6e6;      
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+@media (min-width: 768px){
+    .nav-links{
+        display: flex;
+        flex-direction: row;
+    }
+    .menu-btn{
+        display: none;
+    }
+    .projects-grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}  
+section {
+    animation: fadeUp 0.8s ease-in-out;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+} 
+.contact-info {
+    background: var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+    color: var(--text-color);
+}
+
+.contact-info a {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+
+footer {
+    background: #1c1c1c;
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    margin-top: 2rem;
+}
